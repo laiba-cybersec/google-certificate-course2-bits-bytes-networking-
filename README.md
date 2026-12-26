@@ -46,4 +46,4 @@ Google IT Support Professional Certificate — **Course 2: The Bits and Bytes of
 * **Screenshot:** *<img width="1366" height="768" alt="Screenshot (187)" src="https://github.com/user-attachments/assets/734876b5-33d1-413b-9761-652e18895cbd" />
 
 
-**Next:** [Module 2: The Network Layer](module-2-the-network-layer) — *Note: Each module links to the next one in sequence.*
+**Next:** [Module 2: The Network Layer](module-2-the-network-layer.md) — *Note: Each module links to the next one in sequence.*
